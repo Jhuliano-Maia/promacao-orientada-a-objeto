@@ -7,7 +7,7 @@
 class Aluno:
     #Comentario em linha
     #atributo de classe abaixo
-    instituicaoEnsino: str
+    instituicaoEnsino: "IFAM"
 
     #Construtor
     #Os atributos de instância estão sempre como parametros do construtor
@@ -17,7 +17,6 @@ class Aluno:
         self.matricula = matricula
         self.nome = nome
         self.idade = idade
-        self.instituicaoEnsino = "IFAM"
         print("------------------------------------------------------------------")
         print("Objeto Aluno criado com sucesso...")
         print("------------------------------------------------------------------")
